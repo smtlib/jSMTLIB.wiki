@@ -14,7 +14,7 @@ The jSMTLIB project is hosted on github.
 
 ## Licensing and copyright
 All materials are copyright by David R. Cok.
-The software is licensed under the Apache 2 license.
+The software is licensed under the <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache 2 license</a>.
 
 
 
