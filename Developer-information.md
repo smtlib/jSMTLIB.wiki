@@ -2,12 +2,12 @@
 The jSMTLIB sources are organized as follows.
 * The main repository is obtained by cloning: https://github.com/smtlib/jSMTLIB.git
 * There are four branches:
-** The gh_pages branch, which is only used to update the project website and 
+ * The gh_pages branch, which is only used to update the project website and 
 should have no other material on it. Committing and pushing changes there will 
 update the project web site. 
-** The release branch, which is only used for actual public releases.
-** The master branch, which is for merges of stable, tested, material.
-** The develop branch, which is for merges of material before merging to master;
+ * The release branch, which is only used for actual public releases.
+ * The master branch, which is for merges of stable, tested, material.
+ * The develop branch, which is for merges of material before merging to master;
 this branch may be unstable at any given time; most actual development should
 occur on local branches.
 
