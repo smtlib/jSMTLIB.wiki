@@ -1,7 +1,3 @@
-# Organization of the jSMTLIB project
-
-
-
 ## Repository organization
 The jSMTLIB sources are organized as follows.
 * The main repository is obtained by cloning: https://github.com/smtlib/jSMTLIB.git
