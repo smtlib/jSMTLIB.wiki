@@ -24,4 +24,27 @@ The jSMTLIB source code is organized as a set of Eclipse projects
 * SMTFeature - the Eclipse Feature for deploying the plugin
 * SMTUpdateSite - the staging area for the Eclipse update site for installing the jSMTLIB plugin
 
-# Downloading and installing jSMTLIB
+# Branch and merge policy
+The normal work-flow should be:
+* Create a new local branch to do some new work, based on the HEAD of the develop branch
+* Add tests and new development to the branch
+* When the work is complete, with new tests to validate it, and all other tests are also working, then ...
+** Merge from the develop branch to your local branch to update with any changes while your were working
+** Resolve merge conflicts, recheck that all tests are working
+* Repeat the above if any new changes have been pushed to the develop branch
+* The merge your local branch to the develop branch; this should now be an easy, automatic merge - but nevertheless, test again.
+* When the develop branch is stable with an appropriate bundle of features
+** Issue a pull request on the master branch
+** The build master will merge the request onto master from the develop branch
+* If any changes are pushed directly to the master branch, they should also be merged to the develop branch.
+* When a release is ready, it is staged on the master branch and then merged over to the release branch with an appropriate version number and release notes.
+
+# Running tests
+In a development environment, the tests are run using the "SMT tests" launch configuration.
+
+(TBD) Needed:
+* GUI tests
+* release tests outside the Eclipse environment
+
+# Creating a release
+... TBD ...
