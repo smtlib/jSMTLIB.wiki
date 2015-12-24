@@ -41,6 +41,8 @@ In a development environment, the tests are run using the "SMT tests" launch con
 (TBD) Needed:
 * GUI tests
 * release tests outside the Eclipse environment
+* scriptable mechanisms for running and reporting nightly tests
 
 # Creating a release
-... TBD ...
+... TBD ... procedure and a script to easily automate the procedure
+
