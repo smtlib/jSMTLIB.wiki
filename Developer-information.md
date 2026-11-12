@@ -1,48 +1,28 @@
-## Repository organization
-The jSMTLIB sources are organized as follows.
-* The main repository is obtained by cloning: https://github.com/smtlib/jSMTLIB.git
-* There are four branches:
- * The **gh_pages** branch, which is only used to update the project website and 
-should have no other material on it. Committing and pushing changes there will 
-update the project web site. 
- * The **release** branch, which is only used for actual public releases.
- * The **master** branch, which is for merges of stable, tested, material.
- * The **develop** branch, which is for merges of material before merging to master;
-this branch may be unstable at any given time; most actual development should
-occur on local branches.
+The repository's [CONTRIBUTING.md](https://github.com/smtlib/jSMTLIB/blob/dev/CONTRIBUTING.md) states how to
+contribute and what a pull request needs. This page gives background.
+
+## Branches
+* **dev** -- development; pull requests target it. Work is done on feature branches made from `dev`.
+* **master** -- releases. `dev` is merged into `master` when a release is ready.
+* **gh-pages** -- the project website.
 
 ## Code organization
-The jSMTLIB source code is organized as a set of Eclipse projects
-(The gh-pages branch is not an Eclipse project).
-* **SMT** - the source for the jSMTLIB library and tools
-* **SMTPlugin** - the source for the Eclipse plugin for editing SMTLIB files
-* **SMTTests** - functional and unit tests for the library
-* **SMTFeature** - the Eclipse Feature for deploying the plugin
-* **SMTUpdateSite** - the staging area for the Eclipse update site for installing the jSMTLIB plugin
+* **SMT** -- the jSMTLIB library and command-line tool (`make build` builds `jSMTLIB.jar`)
+* **SMTlsp** -- a language server for SMT-LIB, built on the library
+* **SMTTests** -- tests of the library and the language server (see its README)
+* **SMTPlugin**, **SMTFeature**, **SMTUpdateSite** -- the Eclipse plug-in, its feature and its update site
 
-# Branch and merge policy
-The normal work-flow should be:
-* Create a new local branch to do some new work, based on the HEAD of the develop branch
-* Add tests and new development to the branch
-* When the work is complete, with new tests to validate it, and all other tests are also working, then ...
- * Merge from the develop branch to your local branch to update with any changes while your were working
- * Resolve merge conflicts, recheck that all tests are working
-* Repeat the above if any new changes have been pushed to the develop branch
-* The merge your local branch to the develop branch; this should now be an easy, automatic merge - but nevertheless, test again.
-* When the develop branch is stable with an appropriate bundle of features
- * Issue a pull request on the master branch
- * The build master will merge the request onto master from the develop branch
-* If any changes are pushed directly to the master branch, they should also be merged to the develop branch.
-* When a release is ready, it is staged on the master branch and then merged over to the release branch with an appropriate version number and release notes.
+## Building and testing
+The build needs a JDK (21 or later) and `make`. In `SMT/`, `make build` builds the jar and `make test` runs
+the test suite. Tests with real solvers need the solver binaries from the
+[Solvers](https://github.com/smtlib/Solvers) repository; `SMTTests/README.md` describes how they are found
+and chosen.
 
-# Running tests
-In a development environment, the tests are run using the "SMT tests" launch configuration.
+Continuous integration builds and tests each push to `dev` and `master` on Linux, macOS and Windows, and
+runs CodeQL static analysis.
 
-(TBD) Needed:
-* GUI tests
-* release tests outside the Eclipse environment
-* scriptable mechanisms for running and reporting nightly tests
-
-# Creating a release
-... TBD ... procedure and a script to easily automate the procedure
-
+## Creating a release
+The release number is in `SMT/version.txt`. A push to `master` builds and tests the release and uploads
+`jSMTLIB.jar` to a draft GitHub release with that number. The release manager writes the release notes and
+publishes the release, then increments `SMT/version.txt` so the released version cannot be
+overwritten.

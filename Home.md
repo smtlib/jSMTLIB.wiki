@@ -7,14 +7,12 @@ The jSMTLIB project produces resources for using SMT-LIB files and solvers:
 These materials are all in progress, but are used by other projects.
 
 ## Location
-The jSMTLIB project is hosted on github.
-* The github project is at https://github.com/smtlib/jSMTLIB
-* The project website is at http://smtlib.github.io/jSMTLIB/
+The jSMTLIB project is hosted on GitHub.
+* The GitHub project is at https://github.com/smtlib/jSMTLIB
+* The project website is at https://smtlib.github.io/jSMTLIB/
 * The project wiki (this page) is at https://github.com/smtlib/jSMTLIB/wiki
 
 ## Licensing and copyright
 All materials are copyright by David R. Cok.
-The software is licensed under the <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache 2 license</a>.
-
-
-
+The jSMTLIB library and tools are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+The Eclipse plug-in is licensed under the [Eclipse Public License 2.0](https://www.eclipse.org/legal/epl-2.0/).
