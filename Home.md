@@ -14,5 +14,6 @@ The jSMTLIB project is hosted on GitHub.
 
 ## Licensing and copyright
 All materials are copyright by David R. Cok.
-The jSMTLIB library and tools are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+The jSMTLIB library and tools are licensed under the [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
+with [LLVM Exceptions](https://spdx.org/licenses/LLVM-exception.html).
 The Eclipse plug-in is licensed under the [Eclipse Public License 2.0](https://www.eclipse.org/legal/epl-2.0/).
